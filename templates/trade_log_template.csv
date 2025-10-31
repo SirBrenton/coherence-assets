@@ -1,0 +1,2 @@
+symbol,entry_time,entry_price,exit_time,exit_price,side,qty,fees_paid,slippage_bps,exit_reason
+SPY,2024-09-30 14:35:00,437.15,2024-10-01 10:05:00,439.80,LONG,100,0.00,5,signal_flip
